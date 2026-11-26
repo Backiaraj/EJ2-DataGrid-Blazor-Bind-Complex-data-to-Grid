@@ -1,50 +1,56 @@
-# Bind Complex Data to Blazor DataGrid
+# Blazor DataGrid Bind Complex Data to Grid
 
-This example shows that how to bind an complex data to [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid).
+## Overview
 
-## Features
+This sample demonstrates how to bind complex object data to a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid). Instead of using a collection that contains only primitive properties, the Grid is configured to consume records that contain nested or related objects and display values from those complex structures. This pattern is useful when application data is represented through rich domain models and Grid columns must access values from object hierarchies rather than flat data sources.
 
-- **Complex Data Binding** - Seamlessly bind nested object properties to grid columns
-- **Inline Editing** - Add, edit, and delete records with inline editing mode
-- **Sorting & Filtering** - Built-in sorting, filtering, and searching across all columns
-- **Responsive Paging** - Handle large datasets with efficient pagination
-- **Template Columns** - Customize column display with Razor templates
-- **Real-time Updates** - Immediately reflect changes in the grid
+## Key Features
+
+- Demonstrates binding complex object data to a Syncfusion Blazor DataGrid.
+- Shows how Grid columns can display values originating from nested object structures.
+- Uses a dedicated data source defined within the project to populate Grid records.
+- Provides a reference implementation for displaying non-flat business models inside a Grid.
+- Demonstrates DataGrid rendering with object-based data rather than simple primitive collections.
+- Includes supporting model and data-generation classes used by the sample.
 
 ## Prerequisites
 
-* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+* Visual Studio 2022 or Visual Studio Code
+* .NET SDK compatible with the project's target framework
 
-## Getting Started
+## How to Run the Project
 
-### Clone the repository
+**Visual Studio 2022**
+
+1. Clone or download the repository.
+2. Open the verified solution file: `CrudAsynchronousSample.sln`.
+3. Restore NuGet packages.
+4. Ensure the startup project is `CrudAsynchronousSample` if multiple startup projects are present.
+5. Build the solution.
+6. Run the application using `Ctrl+F5`.
+7. Access the application at the local URL displayed by the ASP.NET Core launch output. `[VERIFY: local development URL]`
+
+**Visual Studio Code**
+
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the project directory that contains `CrudAsynchronousSample.csproj`.
 
 ```bash
-git clone https://github.com/SyncfusionExamples/EJ2-DataGrid-Blazor-Bind-Complex-data-to-Grid.git
-cd BindComplexDataToGrid
-```
-
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
-
-```bash
-# Restore dependencies
 dotnet restore
-
-# Run the project
 dotnet run
 ```
 
-## References
+## Project Structure
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/data-binding/local-data
+`Pages/` — contains the Razor page that hosts the Syncfusion DataGrid and binds the complex data source.
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/custom-binding?theme=bootstrap5
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- For official documentation related to complex data binding in the DataGrid, see https://help.syncfusion.com/grid-sdk/blazor/data-grid/column-rendering#complex-data-generation
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
