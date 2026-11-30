@@ -29,14 +29,19 @@ This sample demonstrates how to bind complex object data to a Syncfusion [Blazor
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `BindComplexDataToGrid.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd EJ2-DataGrid-Blazor-Bind-Complex-data-to-Grid
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
